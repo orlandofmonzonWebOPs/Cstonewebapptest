@@ -195,3 +195,36 @@ a:focus-visible,button:focus-visible { outline:3px solid #725027; outline-offset
 .contact-panel--prayer .contact-form { background:var(--white); }
 #prayer-form-status:empty { display:none; }
 #prayer-form-status { margin:18px 0 0; }
+
+/* Founder profile uses the shared site shell and brand palette. */
+.founder-content { color:#3d284b; }
+.founder-intro { display:grid; grid-template-columns:minmax(220px,340px) minmax(0,1fr); gap:6vw; padding:64px 7vw; align-items:center; }
+.founder-portrait { margin:0; padding:12px; border:1px solid #ca9b56; background:#e9d6c7; }
+.founder-portrait img { display:block; width:100%; height:auto; }
+.founder-content p,.founder-content li { font-size:14px; line-height:1.8; }
+.founder-content .creds { color:#725027; font-weight:700; margin-bottom:6px; }
+.founder-content .role { margin-top:0; }
+.founder-content h2 { font-size:clamp(2.3rem,4.5vw,4rem); }
+.founder-content .tagline { font-size:30px; line-height:1.1; margin-top:26px; letter-spacing:-.025em; }
+.founder-content .tags { font:500 10px/1.8 DM Mono,monospace; color:#725027; margin:22px 0; }
+.founder-content .stats { background:#ca9b56; padding:32px 7vw; }
+.founder-content .stats .wrap { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; }
+.founder-content .stat b { display:block; font:600 56px/1 Newsreader,Georgia,serif; }
+.founder-content .stat span { display:block; font-size:12px; margin-top:10px; }
+.founder-content .block { padding:56px 7vw; border-bottom:1px solid var(--line); }
+.founder-content .block:nth-of-type(3) { background:#e9d6c7; }
+.founder-content .block:nth-of-type(4) { background:#e8d6f5; }
+.founder-content .bio { display:grid; grid-template-columns:1fr 1fr; gap:32px; margin-top:24px; }
+.founder-content .bio p { margin:0; }
+.founder-content .results { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:26px; margin-top:32px; }
+.founder-content .card { border-top:1px solid #725027; padding-top:20px; }
+.founder-content h3 { font-size:27px; }
+.founder-content .ch { color:#725027; }
+.founder-content .cols { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; margin-top:24px; }
+.founder-content ul { padding-left:18px; }
+.founder-contact { padding:56px 7vw; background:var(--cream); }
+.founder-contact dl { display:grid; grid-template-columns:auto minmax(0,1fr); gap:14px 24px; margin:28px 0; font-size:14px; }
+.founder-contact dd { margin:0; overflow-wrap:anywhere; }
+.founder-contact a { color:#3d284b; text-underline-offset:4px; }
+.founder-profile-link { margin-top:14px; }
+@media(max-width:760px) { .founder-intro { grid-template-columns:1fr; padding:42px 7vw; }.founder-portrait { max-width:340px; }.founder-content .bio,.founder-content .cols,.founder-content .results { grid-template-columns:1fr; }.founder-content .stats .wrap { grid-template-columns:1fr; }.founder-contact dl { grid-template-columns:1fr; gap:8px; }.founder-contact dd { margin-bottom:12px; } }
