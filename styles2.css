@@ -63,7 +63,7 @@ footer { min-height:88px; background:#123e42; }
 @media (max-width:760px){ .hero{min-height:600px;padding:22px 5vw 0}.hero__copy{margin:90px 0 60px 0}.company-name{font-size:14px}.contact-link{font-size:10px}.main-nav{grid-template-columns:repeat(3,1fr)}.main-nav a{min-height:65px;padding:11px;font-size:10px}.main-nav a:nth-child(3n){border-right:1px solid rgba(248,245,237,.3)}.main-nav a:nth-child(n+4){border-top:1px solid rgba(248,245,237,.3)}.panel{grid-template-columns:1fr;gap:27px;padding:42px 7vw;min-height:600px}.panel__content{max-width:100%}.cell-art,.science-grid,.orbit,.impact-number{justify-self:start;margin-left:18px;transform:scale(.8);transform-origin:left center}.science-grid{margin-top:-10px;}.partner-gallery{grid-column:1;grid-template-columns:repeat(2,1fr);margin-top:0}.panel--pipeline{min-height:780px;} }
 
 /* Detail pages share the home page's section palettes and typography. */
-.hero--detail { min-height:350px; }
+.hero--detail { min-height:630px; }
 .hero--detail .hero__copy { margin-top:65px; margin-bottom:55px; }
 .panel--newsroom { background:var(--cream); }
 .detail-intro { min-height:650px; row-gap:42px; }
@@ -75,7 +75,7 @@ h3 { margin:0 0 15px; font:600 30px/1.1 Newsreader,Georgia,serif; letter-spacing
 footer { padding:30px 5vw; display:flex; justify-content:space-between; align-items:center; gap:24px; color:var(--white); }
 footer strong { font-size:14px; } footer p { font-size:12px; margin:9px 0 0; } footer a { color:var(--white); font-size:12px; }
 a:focus-visible,button:focus-visible { outline:3px solid #725027; outline-offset:5px; }
-@media(max-width:760px) { .detail-grid,.detail-next { grid-column:1; }.detail-grid { grid-template-columns:1fr; }.hero--detail { min-height:320px; }.hero--detail .hero__copy { margin-top:60px; }.hero__top { grid-template-columns:auto 1fr; gap:18px; }.company-name { text-align:right; letter-spacing:.12em; }.contact-link { grid-column:2; }.detail-intro { min-height:0; }footer { align-items:flex-start; flex-direction:column; } }
+@media(max-width:760px) { .detail-grid,.detail-next { grid-column:1; }.detail-grid { grid-template-columns:1fr; }.hero--detail { min-height:600px; }.hero--detail .hero__copy { margin-top:60px; }.hero__top { grid-template-columns:auto 1fr; gap:18px; }.company-name { text-align:right; letter-spacing:.12em; }.contact-link { grid-column:2; }.detail-intro { min-height:0; }footer { align-items:flex-start; flex-direction:column; } }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; }.team-slide { animation:none; } }
 
 /* People-first homepage: existing brand typography, palette, and navigation. */
@@ -228,3 +228,22 @@ a:focus-visible,button:focus-visible { outline:3px solid #725027; outline-offset
 .founder-contact a { color:#3d284b; text-underline-offset:4px; }
 .founder-profile-link { margin-top:14px; }
 @media(max-width:760px) { .founder-intro { grid-template-columns:1fr; padding:42px 7vw; }.founder-portrait { max-width:340px; }.founder-content .bio,.founder-content .cols,.founder-content .results { grid-template-columns:1fr; }.founder-content .stats .wrap { grid-template-columns:1fr; }.founder-contact dl { grid-template-columns:1fr; gap:8px; }.founder-contact dd { margin-bottom:12px; } }
+
+/* Navigation alongside the logo, above the hero. */
+.site-topbar { position:sticky; top:0; z-index:100; display:flex; align-items:center; gap:24px; padding:14px 4vw; background:#3d284b; color:var(--white); box-shadow:0 5px 18px rgba(19,10,25,.18); }
+.site-topbar__brand { display:flex; align-items:center; gap:16px; flex-shrink:0; }
+.site-topbar .brand-mark { width:88px; height:76px; border-radius:0; background:transparent; }
+.site-topbar .brand-mark img { width:88px; height:76px; }
+.site-topbar .company-name { font-size:22.5px; letter-spacing:.08em; padding:0; }
+.site-topbar .company-name span { display:block; }
+.site-topbar .main-nav { position:static; display:flex; flex:1; justify-content:flex-end; flex-wrap:wrap; gap:4px; border:0; background:transparent; box-shadow:none; }
+.site-topbar .main-nav a { display:flex; align-items:center; min-height:44px; padding:10px 12px; border:0; border-radius:2px; font-size:12px; white-space:nowrap; }
+.site-topbar .main-nav a span { display:none; }
+.site-topbar .contact-link { flex-shrink:0; border:1px solid #ca9b56; padding:12px; white-space:nowrap; }
+.site-topbar .contact-link[aria-current="page"] { background:var(--white); color:#3d284b; }
+@media(max-width:1200px) { .site-topbar { gap:16px; flex-wrap:wrap; }.site-topbar .main-nav { order:3; flex-basis:100%; justify-content:center; }.site-topbar .contact-link { margin-left:auto; } }
+@media(max-width:760px) { .site-topbar { position:relative; padding:12px 5vw; gap:12px; }.site-topbar .company-name { font-size:17.5px; text-align:left; }.site-topbar__brand { gap:10px; }.site-topbar .brand-mark,.site-topbar .brand-mark img { width:65px; height:60px; }.site-topbar .contact-link { font-size:10px; padding:10px; }.site-topbar .main-nav { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4px; }.site-topbar .main-nav a { justify-content:center; padding:10px 4px; font-size:11px; white-space:normal; text-align:center; } }
+@media(max-width:360px) { .site-topbar .company-name { font-size:15px; letter-spacing:0; }.site-topbar .contact-link { padding:8px; } }
+
+.site-topbar .brand-mark { background:#fff; border-radius:4px; padding:6px; }
+.site-topbar .brand-mark img { max-width:100%; max-height:100%; }
