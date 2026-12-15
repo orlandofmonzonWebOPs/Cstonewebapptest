@@ -303,3 +303,13 @@ a:focus-visible,button:focus-visible { outline:3px solid #725027; outline-offset
 .senior-experts__card .senior-experts__role { color:#725027; font-weight:700; }
 @media(max-width:1000px) { .senior-experts__grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:760px) { .senior-experts { padding:42px 7vw; }.senior-experts__grid { grid-template-columns:1fr; }.senior-experts__card { padding:22px; } }
+
+/* Compact standards infographic on the Impact page. */
+.team-standards { padding:44px 7vw; }
+.team-standards .standards-cloud { max-width:1000px; padding:20px 0; margin:18px auto; gap:12px 18px; }
+.team-standards .standard-word--1 { font-size:clamp(14px,1.3vw,20px); }
+.team-standards .standard-word--2 { font-size:clamp(17px,1.7vw,26px); }
+.team-standards .standard-word--3 { font-size:clamp(20px,2.3vw,35px); }
+.team-standards .standard-word--4 { font-size:clamp(25px,2.9vw,44px); }
+.team-standards .standard-word--5 { font-size:clamp(30px,3.4vw,53px); }
+@media(max-width:760px) { .team-standards { padding:32px 7vw; }.team-standards .standards-cloud { gap:10px 12px; padding:14px 0; } }
