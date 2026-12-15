@@ -365,3 +365,13 @@ a:focus-visible,button:focus-visible { outline:3px solid #725027; outline-offset
 .mission-capabilities__note { text-align:center; color:#496166; font-size:12px; line-height:1.8; }
 @media(max-width:900px) { .mission-capabilities__grid { grid-template-columns:1fr; } }
 @media(max-width:760px) { .mission-capabilities { padding:42px 7vw; }.capability-area { padding:22px; } }
+
+/* Mission sections follow the site's alternating brand palette. */
+.mission-capabilities { background:#e9d6c7; }
+.mission-capabilities__grid .capability-area:nth-child(1) { background:#fcf7ef; }
+.mission-capabilities__grid .capability-area:nth-child(2) { background:#e8d6f5; }
+.mission-capabilities__grid .capability-area:nth-child(3) { background:#f4ead8; }
+.mission-capabilities .capability-area__proof { background:rgba(255,255,255,.55); }
+.how-we-work { background:#e8d6f5; }
+.how-we-work .work-step__deliverable { background:#fcf7ef; border-color:#c7b1d5; }
+.how-we-work .work-step__principle { color:#61421f; }
