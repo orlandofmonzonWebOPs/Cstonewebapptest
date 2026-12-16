@@ -455,3 +455,6 @@ a:focus-visible,button:focus-visible { outline:3px solid #725027; outline-offset
   .hero[class*="hero--"] { background-position:64% center; }
   .hero--home { min-height:360px; }
 }
+
+.carousel-rotation { display:block; margin:10px auto 0; padding:7px 12px; color:#3d284b; border:1px solid #a58ab4; border-radius:4px; background:transparent; font:600 12px Manrope,Arial,sans-serif; cursor:pointer; }
+.carousel-rotation:hover { background:#e8d6f5; }
