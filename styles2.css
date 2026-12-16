@@ -375,3 +375,83 @@ a:focus-visible,button:focus-visible { outline:3px solid #725027; outline-offset
 .how-we-work { background:#e8d6f5; }
 .how-we-work .work-step__deliverable { background:#fcf7ef; border-color:#c7b1d5; }
 .how-we-work .work-step__principle { color:#61421f; }
+
+/* Image banner preserves the complete circular infographic at every screen size. */
+.standards-banner { margin:28px 0 20px; }
+.standards-banner img { display:block; width:100%; height:auto; object-fit:contain; border-radius:6px; }
+
+.standards-subtitle { margin:18px 0 0; color:#496166; font-size:16px; line-height:1.6; }
+
+/* Default compact hero spacing across the site. */
+.hero { padding-top:24px; }
+.hero .hero__copy { margin-top:40px; margin-bottom:16px; }
+@media(max-width:760px) { .hero { padding-top:18px; }.hero .hero__copy { margin-top:22px; } }
+
+/* Match hero image areas regardless of how much text each page contains. */
+.hero,.hero--detail { min-height:420px; display:flex; align-items:center; padding-top:24px; padding-bottom:24px; }
+.hero .hero__copy { margin-top:0; margin-bottom:0; width:100%; }
+@media(max-width:760px) { .hero,.hero--detail { min-height:400px; padding-top:18px; padding-bottom:18px; }.hero .hero__copy { margin-top:0; margin-bottom:0; } }
+
+/* Impact hero */
+.hero--impact {
+  background-image: linear-gradient(90deg, rgba(35, 20, 48, .78) 0%, rgba(35, 20, 48, .38) 32%, rgba(35, 20, 48, .08) 65%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-medical-data.png");
+  background-position: center center;
+  background-size: cover;
+  min-height: clamp(280px, 32vw, 460px);
+}
+.hero--impact .hero__copy {
+  color: #fffaf2;
+  text-shadow: 0 2px 12px rgba(20, 10, 30, .8);
+}
+.hero--impact .eyebrow { color: #fffaf2; }
+@media (max-width: 760px) {
+  .hero--impact {
+    min-height: 260px;
+    background-position: 62% center;
+    background-image: linear-gradient(90deg, rgba(35, 20, 48, .88), rgba(35, 20, 48, .5) 55%, rgba(35, 20, 48, .18)), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-medical-data.png");
+  }
+}
+
+/* Partners hero */
+.hero--partners {
+  background-image: linear-gradient(90deg, rgba(35, 20, 48, .78) 0%, rgba(35, 20, 48, .38) 32%, rgba(35, 20, 48, .08) 65%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-diagnostics.png");
+  background-position: center center;
+  background-size: cover;
+  min-height: clamp(280px, 32vw, 460px);
+}
+.hero--partners .hero__copy, .hero--partners .eyebrow { color: #fffaf2; }
+.hero--partners .hero__copy { text-shadow: 0 2px 12px rgba(20, 10, 30, .8); }
+@media (max-width: 760px) {
+  .hero--partners {
+    min-height: 260px;
+    background-position: 62% center;
+    background-image: linear-gradient(90deg, rgba(35, 20, 48, .88), rgba(35, 20, 48, .5) 55%, rgba(35, 20, 48, .18)), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-diagnostics.png");
+  }
+}
+
+/* Page-specific editorial hero banners */
+.hero--mission { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-mission.png"); }
+.hero--team { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-team.png"); }
+.hero--newsroom { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-newsroom.png"); }
+.hero--contact { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-contact.png"); }
+.hero--home { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-home.png"); }
+.hero--founder { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-founder.png"); }
+.hero--eric-auger { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-eric-auger.png"); }
+.hero--jonathan-ali { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-jonathan-ali.png"); }
+.hero--josh-serrano { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-josh-serrano.png"); }
+.hero--joyce-schrickel { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-joyce-schrickel.png"); }
+.hero--luis-morejon { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-luis-morejon.png"); }
+.hero--missi-field { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-missi-field.png"); }
+.hero--molly-conn { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-molly-conn.png"); }
+.hero--nancy-grigoriadis { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-nancy-grigoriadis.png"); }
+.hero--orlando-monzon { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-orlando-monzon.png"); }
+.hero--ted-freidline { background-image:linear-gradient(90deg, rgba(35,20,48,.82) 0%, rgba(35,20,48,.58) 30%, rgba(35,20,48,.12) 68%), url("https://cornerstonesiteresources.blob.core.windows.net/siteresources/hero-ted-freidline.png"); }
+
+.hero[class*="hero--"] .hero__copy { color:#fffaf2; text-shadow:0 2px 12px rgba(20,10,30,.8); }
+.hero[class*="hero--"] .eyebrow, .hero[class*="hero--"] .intro { color:#fffaf2; }
+.hero[class*="hero--"] h1 em { color:#f6d49c; }
+.hero--home { background-position:center; min-height:clamp(420px,36vw,560px); }
+@media(max-width:760px) {
+  .hero[class*="hero--"] { background-position:64% center; }
+  .hero--home { min-height:360px; }
+}
