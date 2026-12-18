@@ -32,7 +32,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles2.css?v=azure-heroes-1" />
+    <link rel="stylesheet" href="styles2.css?v=homepage-carousel-20261218" />
     <script type="text/javascript">
       (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -106,7 +106,7 @@
  let index = 0, timer, paused = reduced.matches;
  const show = (next, announce = false) => {
   index = (next + slides.length) % slides.length;
-  slides.forEach((slide, i) => { slide.hidden = i !== index; });
+  slides.forEach((slide, i) => { slide.hidden = i !== index; slide.style.display = i === index ? '' : 'none'; });
   dots.forEach((dot, i) => { if (i === index) dot.setAttribute('aria-current','true'); else dot.removeAttribute('aria-current'); });
   if (announce) carousel.querySelector('[data-hero-status]').textContent = `Highlight ${index + 1} of ${slides.length}`;
  };
@@ -117,12 +117,12 @@
  carousel.querySelector('[data-hero-next]').addEventListener('click', () => manual(index + 1));
  dots.forEach((dot, i) => dot.addEventListener('click', () => manual(i)));
  const label = () => { pause.textContent = paused ? 'Play slideshow' : 'Pause slideshow'; };
- pause.addEventListener('click', () => { paused = !paused; label(); start(); });
+ pause.addEventListener('click', () => { paused = !paused; show(0); label(); start(); });
  carousel.addEventListener('mouseenter', stop); carousel.addEventListener('mouseleave', start);
  carousel.addEventListener('focusin', stop); carousel.addEventListener('focusout', () => setTimeout(start, 0));
  document.addEventListener('visibilitychange', start);
- reduced.addEventListener('change', () => { paused = reduced.matches; label(); start(); });
- label(); start();
+ reduced.addEventListener('change', () => { paused = reduced.matches; show(0); label(); start(); });
+ show(0); label(); start();
 })();
 </script>
 </body>
