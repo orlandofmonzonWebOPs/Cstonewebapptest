@@ -528,3 +528,23 @@ a:focus-visible,button:focus-visible { outline:3px solid #725027; outline-offset
 .home-hero-capabilities .mission-capabilities__promise { font-size:9px; margin:12px 0 0; line-height:1.4; }
 @media(max-width:900px) { .home-hero-capabilities .mission-capabilities__grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
 @media(max-width:760px) { .homepage-carousel .home-hero-capabilities { justify-content:flex-start; padding:18px 5vw; }.home-hero-capabilities .mission-capabilities__grid { grid-template-columns:1fr; }.home-hero-capabilities .capability-area { padding:12px; }.home-hero-capabilities .capability-area h3 { font-size:20px; } }
+
+/* Shared delivery experience in the homepage carousel. */
+.homepage-carousel .home-hero-proof { flex-direction:column; align-items:stretch; justify-content:center; padding:20px 5vw; background:#f4f1ea; color:#3d284b; overflow-y:auto; }
+.home-hero-proof > .kicker { color:#725027; font-size:9px; margin:0 0 8px; }
+.home-hero-proof > h2 { font-size:clamp(26px,2.8vw,40px); line-height:1.05; }
+.home-hero-proof .team-proof__grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 20px; margin-top:18px; }
+.home-hero-proof .team-proof__card { padding:14px 18px; border-radius:4px; }
+.home-hero-proof .team-proof__card h3 { font-size:22px; line-height:1.1; margin:0; }
+.home-hero-proof .team-proof__card p { font-size:11px; line-height:1.5; margin-top:9px; }
+.home-hero-proof .team-proof__people { font-size:10px; }
+.homepage-carousel__controls { flex-wrap:wrap; }
+@media(max-width:760px) { .homepage-carousel .home-hero-proof { justify-content:flex-start; padding:18px 5vw; }.home-hero-proof .team-proof__grid { grid-template-columns:1fr; }.home-hero-proof .team-proof__card h3 { font-size:20px; } }
+
+/* Distinct med-tech artwork for each homepage highlight. */
+.homepage-carousel .hero--home { background-image:url("hero-carousel-intro.png"); }
+.homepage-carousel .home-hero-standards { background-image:url("hero-carousel-standards.png"); }
+.homepage-carousel .home-hero-experts { background-image:url("hero-carousel-experts.png"); }
+.homepage-carousel .home-hero-capabilities { background-image:url("hero-carousel-capabilities.png"); }
+.homepage-carousel .home-hero-proof { background-image:url("hero-carousel-results.png"); }
+.homepage-carousel .home-hero-slide { background-size:cover; background-position:center; background-repeat:no-repeat; }
