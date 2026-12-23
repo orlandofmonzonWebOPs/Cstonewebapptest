@@ -503,3 +503,28 @@ a:focus-visible,button:focus-visible { outline:3px solid #725027; outline-offset
 /* Gold surrounds the standards image without recoloring the artwork. */
 .homepage-carousel .home-hero-standards { background:#ca9b56; }
 .homepage-carousel .home-hero-standards h2 { background:transparent; }
+
+/* Senior experts hero: six clear profile links in a balanced grid. */
+.homepage-carousel .home-hero-experts { flex-direction:column; align-items:stretch; justify-content:center; padding:24px 6vw; background:#e8d6f5; color:#3d284b; }
+.home-hero-experts > .kicker { color:#725027; margin:0 0 8px; }
+.home-hero-experts > h2 { font-size:clamp(26px,3vw,42px); line-height:1.05; margin:0; }
+.home-hero-experts .senior-experts__grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px 24px; margin-top:22px; }
+.home-hero-experts .senior-experts__card { background:rgba(252,247,239,.8); padding:16px 18px; border:1px solid rgba(61,40,75,.15); border-radius:4px; }
+.home-hero-experts .senior-experts__card:first-child { background:#f4ead8; border-color:#ca9b56; }
+.home-hero-experts .senior-experts__card h3 { font-size:clamp(19px,1.8vw,26px); line-height:1.1; margin:0; }
+.home-hero-experts .senior-experts__role { margin:8px 0 0; font-size:12px; line-height:1.4; color:#61421f; }
+@media(max-width:760px) { .homepage-carousel .home-hero-experts { padding:16px 5vw; }.home-hero-experts > .kicker { font-size:8px; }.home-hero-experts > h2 { font-size:26px; }.home-hero-experts .senior-experts__grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:14px; }.home-hero-experts .senior-experts__card { padding:10px; }.home-hero-experts .senior-experts__card h3 { font-size:18px; }.home-hero-experts .senior-experts__role { font-size:10px; margin-top:5px; } }
+
+/* Engineering capabilities homepage slide. */
+.homepage-carousel .home-hero-capabilities { flex-direction:column; align-items:stretch; justify-content:center; padding:18px 5vw; background:#e9d6c7; color:#3d284b; overflow-y:auto; }
+.home-hero-capabilities > .kicker { font-size:9px; color:#725027; margin:0 0 6px; }
+.home-hero-capabilities > h2 { font-size:clamp(24px,2.6vw,38px); line-height:1.05; }
+.home-hero-capabilities .mission-capabilities__lead { font-size:12px; margin:8px 0 0; line-height:1.4; }
+.home-hero-capabilities .mission-capabilities__grid { margin-top:14px; gap:14px; }
+.home-hero-capabilities .capability-area { padding:14px; background:#fcf7ef; border-radius:4px; }
+.home-hero-capabilities .capability-area h3 { font-size:22px; line-height:1.1; margin:0; }
+.home-hero-capabilities .capability-area ul { font-size:11px; line-height:1.5; margin:10px 0; }
+.home-hero-capabilities .capability-area__proof { font-size:10px; line-height:1.45; padding:10px; }
+.home-hero-capabilities .mission-capabilities__promise { font-size:9px; margin:12px 0 0; line-height:1.4; }
+@media(max-width:900px) { .home-hero-capabilities .mission-capabilities__grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(max-width:760px) { .homepage-carousel .home-hero-capabilities { justify-content:flex-start; padding:18px 5vw; }.home-hero-capabilities .mission-capabilities__grid { grid-template-columns:1fr; }.home-hero-capabilities .capability-area { padding:12px; }.home-hero-capabilities .capability-area h3 { font-size:20px; } }
